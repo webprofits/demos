@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Emergency Plumber in Spokane, WA | Division One Plumbing</title>
+  <meta name="description" content="24 hour emergency plumbers in Spokane and Spokane Valley, answered live. Upfront pricing and free onsite estimates. 4.9 stars from 305 Google reviews.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Short page: copy left, form card right. Division One Plumbing tokens. */
+    :root { --navy: #003087; --red: #ED1C24; --ink: #001233; --body: #242424; --muted: #59585B; --soft: #F2F4F8; --line: #DADBDD; --gutter: 24px; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { color: var(--body); background: #fff; font-size: 16px; line-height: 1.5; }
+    img { max-width: 100%; height: auto; display: block; object-fit: initial; }
+    p { max-width: none; margin: 0; }
+    h1, h2, h3 { font-family: var(--font-heading); margin: 0; }
+    .content { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); }
+
+    /* Header: one row */
+    .header { background: #fff; padding: 6px 0; border-bottom: 1px solid var(--line); }
+    .header-wr { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .header-logo img { width: 120px; height: auto; }
+    .phone { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .phone svg { width: 28px; height: 28px; flex: none; }
+    .phone b { display: block; color: var(--navy); font-size: 19px; font-weight: 800; line-height: 1.15; white-space: nowrap; }
+    .phone small { display: block; color: var(--red); font-size: 13px; font-weight: 600; line-height: 1.2; }
+
+    /* Hero split */
+    .hero { padding: 28px 0 48px; }
+    .hero-wr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 56px; align-items: start; }
+    .pills { display: flex; flex-wrap: nowrap; gap: clamp(5px, .6vw, 8px); list-style: none; margin: 0 0 20px; padding: 0; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; background: var(--soft); border: 1px solid var(--line); color: var(--navy); border-radius: 100px; font-size: clamp(9.5px, .87vw, 12.5px); font-weight: 600; line-height: 1; padding: clamp(5px, .5vw, 7px) clamp(8px, .85vw, 12px); }
+    .pill svg { width: clamp(10px, .9vw, 13px); height: clamp(10px, .9vw, 13px); flex: none; }
+    .eyebrow { display: block; font-size: 12px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; color: var(--red); margin: 0 0 8px; }
+    h1 { font-size: 44px; font-weight: 800; line-height: 1.08; letter-spacing: -.02em; color: var(--navy); margin: 0 0 16px; }
+    h1 .l { display: block; }
+    h1 .hl { color: var(--red); }
+    .lead { font-size: 18px; line-height: 1.5; max-width: 560px; text-wrap: pretty; }
+    .hero-left, .hero-right { min-width: 0; }
+    .hero-right { align-self: stretch; } /* full column height, so the sticky form card has room to travel */
+    .jump, .jump-alt { display: none; }
+    .proofline { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 16px 0 0; font-size: 14px; color: var(--muted); }
+    .proofline .stars { color: #F5A623; font-size: 16px; letter-spacing: 2px; line-height: 1; }
+    .proofline b { color: var(--body); }
+
+    /* Blocks: one rhythm, hairline between */
+    .block { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 32px; }
+    .block h2 { font-size: 21px; font-weight: 700; letter-spacing: -.01em; line-height: 1.25; color: var(--navy); margin: 0 0 12px; }
+    .callouts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; list-style: none; margin: 0; padding: 0; }
+    .callouts li { background: var(--soft); border-radius: 6px; padding: 14px 16px; display: grid; grid-template-columns: 20px 1fr; gap: 2px 10px; align-items: start; align-content: start; }
+    .callouts svg, .callouts .num { width: 18px; height: 18px; margin-top: 2px; }
+    .callouts .num { display: flex; align-items: center; justify-content: center; background: var(--red); color: #fff; border-radius: 4px; font-size: 13px; font-weight: 800; line-height: 1; }
+    .callouts b { font-size: 15px; line-height: 1.35; color: var(--navy); }
+    .callouts span.txt { grid-column: 2; font-size: 14px; line-height: 1.45; }
+    .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .tile { margin: 0; }
+    .tile img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+    .tile figcaption { margin-top: 8px; font-size: 13.5px; line-height: 1.35; color: var(--muted); }
+    .tile figcaption b { display: block; color: var(--navy); }
+    .rev-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin: 0 0 12px; }
+    .rev-head h2 { margin: 0; }
+    .rev-nav { display: flex; align-items: center; gap: 8px; flex: none; }
+    .rev-count { font-size: 13px; font-weight: 600; color: var(--muted); white-space: nowrap; margin-right: 4px; }
+    .rev-btn { width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--navy); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: border-color .3s ease, color .3s ease; }
+    .rev-btn svg { width: 14px; height: 14px; }
+    .rev-btn:hover { border-color: var(--red); color: var(--red); }
+    .rev-btn[disabled] { opacity: .35; cursor: default; border-color: var(--line); color: var(--navy); }
+    .quotes { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .quotes::-webkit-scrollbar { display: none; }
+    .quotes blockquote { flex: 0 0 calc((100% - 12px) / 2); scroll-snap-align: start; margin: 0; background: var(--soft); border-radius: 6px; padding: 14px 16px; font-size: 14px; line-height: 1.5; display: flex; flex-direction: column; gap: 10px; }
+    .quotes cite { margin-top: auto; font-style: normal; font-size: 13px; color: var(--muted); }
+    .quotes cite b { color: var(--navy); }
+    .team { width: 100%; aspect-ratio: 1420 / 500; object-fit: cover; border-radius: 6px; margin: 0 0 12px; }
+    .company { font-size: 14.5px; color: var(--muted); }
+
+    /* Form card: the feature */
+    .form-holder { position: sticky; top: 20px; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: 0 18px 40px rgba(0,48,135,.18); }
+    .form-top { background: linear-gradient(135deg, #001233 0%, #003087 100%); padding: 20px; }
+    .form-top .eyebrow { color: #FDE7E8; margin-bottom: 6px; }
+    .form-top h2 { color: #fff; font-size: clamp(20px, 1.7vw, 24px); font-weight: 800; line-height: 1.2; margin: 0 0 6px; }
+    .form-top p { color: rgba(255,255,255,.86); font-size: 14.5px; }
+    .form-body { padding: 20px; }
+    .lead-form { display: grid; gap: 10px; }
+    .lead-form label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .lead-form input, .lead-form select { width: 100%; height: 48px; font-family: var(--font-body); font-size: 15px; color: var(--body); background: #fff; border: 1px solid #cfd4da; border-radius: 5px; padding: 0 14px; }
+    .lead-form ::placeholder { color: #8a929b; }
+    .lead-form input:focus, .lead-form select:focus { outline: 2px solid rgba(237,28,36,.3); border-color: var(--red); }
+    .submit { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; margin-top: 6px; font-family: var(--font-body); font-size: 17px; font-weight: 700; line-height: 1; color: #fff; background: var(--red); border: 2px solid var(--red); border-radius: 5px; box-shadow: 0 6px 14px rgba(237,28,36,.26); cursor: pointer; transition: background .3s ease, color .3s ease; }
+    .submit:hover { background: #fff; color: var(--red); }
+    .form-note { font-size: 13px; color: var(--muted); text-align: center; margin: 10px 0 0; }
+    .form-note a { color: var(--navy); font-weight: 700; white-space: nowrap; text-decoration: none; }
+    .form-trust { display: flex; justify-content: space-between; gap: 6px; list-style: none; margin: 14px 0 0; padding: 14px 0 0; border-top: 1px solid var(--line); font-size: 12px; color: var(--body); }
+    .form-trust li { display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+    .form-trust svg { width: 12px; height: 12px; flex: none; }
+
+    /* Footer */
+    .footer { background: var(--soft); border-top: 1px solid var(--line); padding: 20px 0; font-size: 13px; color: #4a4a4a; }
+    .footer-wr { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .footer-left { display: flex; align-items: center; gap: 18px; }
+    .footer-left img { width: 110px; height: auto; flex: none; }
+    .footer-right { text-align: right; white-space: nowrap; }
+    .footer a { color: var(--navy); }
+
+    /* Brand pass: the site's own hero photo with a navy scrim, its grey panels, navy gradient panel, photo cards and upper case buttons */
+    :root { --soft: #F1F1F1; }
+    .header { background: #F1F1F1; border-bottom: 0; }
+    .hero { position: relative; padding: 0 0 48px; }
+    .hero-bg { position: absolute; top: 0; left: 0; right: 0; height: var(--hero-h, 470px); background: linear-gradient(90deg, rgba(0,18,51,.90) 0%, rgba(0,18,51,.76) 48%, rgba(0,18,51,.52) 100%), url(images/hero-trucks.jpg) center 62% / cover no-repeat; }
+    .hero-wr { position: relative; padding-top: 32px; }
+    .hero-top { padding-bottom: 36px; color: #fff; }
+    .hero-top .pill { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.38); color: #fff; }
+    .hero-top .pill svg path { stroke: #fff; }
+    .hero-top .eyebrow { color: #fff; }
+    .hero-top h1 { color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.35); }
+    .hero-top h1 .hl { color: #fff; box-shadow: inset 0 -0.13em 0 var(--red); }
+    .hero-top .lead { color: #fff; }
+    .hero-top .proofline { color: rgba(255,255,255,.86); }
+    .hero-top .proofline b { color: #fff; }
+    .hero-top + .block { border-top: 0; margin-top: 0; }
+    .block h2 { font-weight: 800; text-wrap: balance; }
+    .form-holder { box-shadow: 0 18px 40px rgba(0,0,0,.28); }
+    .form-top { background: linear-gradient(135deg, #ED1C24 0%, #C9141B 100%); }
+    .form-top .eyebrow { color: #fff; }
+    .form-top p { color: rgba(255,255,255,.95); }
+    .submit { background: var(--navy); border-color: var(--navy); box-shadow: 0 6px 14px rgba(0,48,135,.28); text-transform: uppercase; letter-spacing: .5px; font-size: 16px; }
+    .submit:hover { background: #fff; color: var(--navy); }
+    .lead-form input:focus, .lead-form select:focus { outline: 2px solid rgba(0,48,135,.28); border-color: var(--navy); }
+    .tile-img { position: relative; border-radius: 7px; overflow: hidden; }
+    .tile-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0; }
+    .tile-img::after { content: ""; position: absolute; inset: 45% 0 0 0; background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.8) 100%); }
+    .tile-img b { position: absolute; left: 10px; right: 10px; bottom: 9px; z-index: 1; color: #fff; font-size: 14px; font-weight: 700; line-height: 1.2; }
+    .block.navy { background: linear-gradient(180deg, #003087 0%, #001233 100%); border-top: 0; border-radius: 8px; padding: 20px; }
+    .block.navy .eyebrow { color: #FDE7E8; }
+    .block.navy h2 { color: #fff; }
+    .block.navy .callouts li { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.3); }
+    .block.navy .callouts b { color: #fff; }
+    .block.navy .callouts span.txt { color: rgba(255,255,255,.88); }
+    .block.navy + .block { border-top: 0; padding-top: 0; }
+    .quotes .q-stars { color: #F5A623; font-size: 13px; letter-spacing: 2px; line-height: 1; }
+
+    @media (max-width: 1000px) {
+      .hero-wr { gap: 32px; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); }
+      h1 { font-size: 38px; }
+      .tiles { gap: 10px; }
+      .form-trust { flex-wrap: wrap; justify-content: flex-start; gap: 6px 14px; }
+    }
+    @media (max-width: 860px) {
+      .hero-wr { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+      .form-holder { position: static; }
+      .jump { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; margin-top: 20px; font-size: 17px; font-weight: 700; line-height: 1; color: #fff; background: var(--red); border: 2px solid var(--red); border-radius: 5px; text-decoration: none; }
+      .jump-alt { display: block; margin-top: 16px; text-align: center; font-size: 15px; font-weight: 600; color: var(--navy); }
+      .proofline { margin-top: 20px; }
+    }
+    @media (max-width: 700px) {
+      :root { --gutter: 20px; }
+      body { font-size: 15px; }
+      .header { padding: 8px 0; }
+      .header-logo img { width: 104px; }
+      .phone svg { width: 20px; height: 20px; }
+      .phone b { font-size: 15px; font-weight: 700; }
+      .phone small { display: none; }
+      .hero { padding: 16px 0 32px; }
+      .pills { flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+      .pill { font-size: 12px; padding: 5px 9px; }
+      .eyebrow { font-size: 12px; }
+      h1 { font-size: 29px; line-height: 1.1; margin-bottom: 12px; }
+      .lead { font-size: 16px; line-height: 1.45; }
+      .block { margin-top: 26px; padding-top: 26px; }
+      .block h2 { font-size: 18px; }
+      .callouts { grid-template-columns: 1fr; gap: 8px; }
+      .callouts li { padding: 12px 14px; }
+      .callouts span.txt { font-size: 14.5px; }
+      .tiles { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .quotes { gap: 8px; }
+      .quotes blockquote { flex-basis: 100%; font-size: 14.5px; padding: 12px 14px; }
+      .rev-btn { display: none; }
+      .rev-count { margin: 0 0 3px; }
+      .form-holder { border-radius: 8px; }
+      .form-top { padding: 18px; }
+      .form-top h2 { font-size: 22px; }
+      .form-top p { font-size: 14px; }
+      .form-body { padding: 18px; }
+      .lead-form { gap: 8px; }
+      .lead-form input, .lead-form select { height: 46px; }
+      .submit { min-height: 52px; font-size: 16px; margin-top: 8px; }
+      .form-trust { flex-wrap: wrap; justify-content: flex-start; gap: 6px 14px; }
+      .footer-wr { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .footer-left { align-items: flex-start; gap: 12px; }
+      .footer-left img { width: 100px; }
+      .footer-right { text-align: left; white-space: normal; }
+    }
+    @media (max-width: 480px) {
+      h1 { font-size: 28px; }
+      .tile figcaption { font-size: 13px; }
+    }
+    @media (max-width: 860px) {
+      .jump { text-transform: uppercase; letter-spacing: .5px; font-size: 16px; box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+      .jump-alt { color: #fff; }
+      .hero-bg { background: linear-gradient(180deg, rgba(0,18,51,.86) 0%, rgba(0,18,51,.80) 100%), url(images/hero-trucks.jpg) center 62% / cover no-repeat; }
+    }
+    @media (max-width: 700px) {
+      .hero { padding: 0 0 32px; }
+      .hero-wr { padding-top: 20px; }
+      .hero-top { padding-bottom: 28px; }
+      .hero-top + .block { padding-top: 26px; }
+      .block.navy { padding: 18px 16px; }
+      .tile-img b { font-size: 15px; left: 12px; bottom: 11px; }
+      .submit { font-size: 15px; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="header">
+    <div class="content header-wr">
+      <a href="#top" class="header-logo"><img src="images/logo.svg" alt="Division One Plumbing" width="120" height="58"></a>
+      <a class="phone" href="tel:+15093855593">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#003087" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/><path d="M14.5 6.2a3.6 3.6 0 0 1 3.3 3.3M14.5 2.8a7 7 0 0 1 6.7 6.7" fill="none" stroke="#ED1C24" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span><b>(509) 385-5593</b><small>Answered Live 24 Hours</small></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="content hero-wr">
+      <div class="hero-left">
+        <div class="hero-top">
+        <ul class="pills">
+          <li class="pill"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#ED1C24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Answered Live 24 Hours</li>
+          <li class="pill"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#ED1C24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Free Onsite Estimates</li>
+          <li class="pill"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#ED1C24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Financing Options</li>
+        </ul>
+        <span class="eyebrow">Spokane and Spokane Valley, WA</span>
+        <h1><span class="l">24 Hour Emergency</span> <span class="l">Plumbers in Spokane,</span> <span class="l"><span class="hl">Answered Live</span></span></h1>
+        <p class="lead">When a pipe bursts, sewage backs up or the hot water goes out, a real person answers and a licensed plumber comes out, day or night.</p>
+        <a class="jump" href="tel:+15093855593">Call (509) 385-5593</a>
+        <a class="jump-alt" href="#estimate">Or request a call back</a>
+        <p class="proofline"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4.9 stars</b> from 305 Google reviews</span></p>
+        </div>
+
+        <div class="block">
+          <span class="eyebrow">How it works</span>
+          <h2>From Your Call to the Fix in 4 Steps</h2>
+          <ul class="callouts">
+            <li><span class="num">1</span><b>Call Us Any Hour</b><span class="txt">A person answers the phone 24 hours a day, nights and weekends.</span></li>
+            <li><span class="num">2</span><b>We Come Out</b><span class="txt">A licensed plumber arrives with tools and parts for most jobs.</span></li>
+            <li><span class="num">3</span><b>You See the Price</b><span class="txt">You get an honest estimate and a clear explanation before we start.</span></li>
+            <li><span class="num">4</span><b>We Fix It</b><span class="txt">We stop the damage, make the repair and warranty all our work.</span></li>
+          </ul>
+        </div>
+
+        <div class="block">
+          <span class="eyebrow">What we handle</span>
+          <h2>Plumbing Emergencies We Handle in Spokane</h2>
+          <div class="tiles">
+            <figure class="tile"><div class="tile-img"><img src="images/tile-emergency.jpg" alt="Division One plumber holding a pipe wrench beside a company truck" width="640" height="640"><b>Burst Pipes</b></div><figcaption>Major leaks stopped and repaired</figcaption></figure>
+            <figure class="tile"><div class="tile-img"><img src="images/tile-sewer.jpg" alt="Plumber running a jetting hose into an outdoor sewer cleanout" width="640" height="640"><b>Sewage Backups</b></div><figcaption>Backups and flooding cleared</figcaption></figure>
+            <figure class="tile"><div class="tile-img"><img src="images/tile-water-heater.jpg" alt="Division One plumber testing a water heater with a meter" width="640" height="640"><b>No Hot Water</b></div><figcaption>Water heater repair and replacement</figcaption></figure>
+            <figure class="tile"><div class="tile-img"><img src="images/tile-drains.jpg" alt="Division One plumber feeding a drain cable into a floor drain" width="640" height="640"><b>Clogged Drains</b></div><figcaption>Drain cleaning and hydro jetting</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="block navy">
+          <span class="eyebrow">Before you call a plumber</span>
+          <h2>What Spokane Homeowners Worry About, and What We Do</h2>
+          <ul class="callouts">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#ED1C24"/><path d="M5.5 10.4l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Nobody Picks Up</b><span class="txt">Your call is answered live, nights, weekends and holidays.</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#ED1C24"/><path d="M5.5 10.4l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Paying for a Quote</b><span class="txt">Onsite estimates are free, so you see the price before you decide.</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#ED1C24"/><path d="M5.5 10.4l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Surprise Charges</b><span class="txt">Upfront pricing with no hidden fees, even in emergencies.</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#ED1C24"/><path d="M5.5 10.4l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Being Upsold</b><span class="txt">You get the most practical fix, without pressure or upsells.</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#ED1C24"/><path d="M5.5 10.4l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>A Big Bill at Once</b><span class="txt">Financing and payment plans are available for major repairs.</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#ED1C24"/><path d="M5.5 10.4l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>A Mess Left Behind</b><span class="txt">We treat your home like our own and never leave a mess.</span></li>
+          </ul>
+        </div>
+
+        <div class="block">
+          <span class="eyebrow">What customers say</span>
+          <div class="rev-head">
+            <h2>4.9 Stars From 305 Google Reviews</h2>
+            <div class="rev-nav">
+              <span class="rev-count" aria-live="polite">1 of 5</span>
+              <button class="rev-btn" type="button" data-dir="-1" aria-label="Previous reviews"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button class="rev-btn" type="button" data-dir="1" aria-label="More reviews"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+          <div class="quotes" id="reviews" tabindex="0" aria-label="Customer reviews, swipe or use the arrows for more">
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“Quick response time. Great customer service. Answered their own phone.”<cite><b>Eula Rodriguez</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“Two times we had an emergency and I couldn't believe how fast the guys were out here to fix our issues.”<cite><b>Obsidian Fire</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“Called "emergency" and able to fix same day into evening; as always, very responsive; very professional.”<cite><b>Ronald Smith</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“Division one responded same day to a leak my tenants were experiencing. They found a valve under the kitchen sink failed and they replaced it.”<cite><b>Teresea Dean</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“Dave and Austin came over on short notice, diagnosed my sewer pump and replaced it all within a couple of hours before I had to go to work! Very honest and upfront with prices also.”<cite><b>Roland Rempfher</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“They diagnosed the issue right away and had it fixed within an hour. Everything was explained clearly, with no surprise costs.”<cite><b>Ana Espindola</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“I did not feel hurried or unheard. They addressed everything and nothing felt predatory or salesy.”<cite><b>Gabby C</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“Great service! They were honest and the prices are fair. The best part is that it is a free service call!”<cite><b>Misty Price</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“I had an estimate within an hour of their inspection. They gave me several quotes to choose from. Friendly, and professional.”<cite><b>Joe Blum</b>, Google</cite></blockquote>
+            <blockquote><span class="q-stars" aria-hidden="true">★★★★★</span>“Austin and Dave were very professional and explained all options for the plumbing solutions. They performed the work quickly and cleaned everything up before they left.”<cite><b>Michael Regan</b>, Google</cite></blockquote>
+          </div>
+        </div>
+
+        <div class="block">
+          <img class="team" src="images/team-strip.jpg" alt="Six Division One Plumbing team members standing in front of a company truck" width="1420" height="500">
+          <p class="company">Division One Plumbing is a licensed, bonded and insured contractor based in Spokane Valley, with more than 25 years of hands-on plumbing experience. We serve Spokane, Liberty Lake, Mead, Airway Heights and nearby towns.</p>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="form-holder" id="estimate">
+          <div class="form-top">
+            <span class="eyebrow">Request a call back</span>
+            <h2>Emergency Plumbing Help for Spokane Area Homes</h2>
+            <p>Tell us what's wrong and we'll call you back.</p>
+          </div>
+          <div class="form-body">
+            <form class="lead-form" action="thanks.html" method="get" data-redirect="thanks.html">
+              <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium">
+              <input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid">
+              <input type="hidden" name="_redirect" value="thanks.html">
+              <label for="f-name">First Name</label><input id="f-name" type="text" name="first_name" placeholder="First Name" autocomplete="given-name" required>
+              <label for="f-phone">Phone Number</label><input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" required>
+              <label for="f-city">City or ZIP Code</label><input id="f-city" type="text" name="city_or_zip" placeholder="City or ZIP Code" autocomplete="postal-code" required>
+              <label for="f-problem">What's the problem</label>
+              <select id="f-problem" name="problem">
+                <option value="">What's the problem? (not sure is fine)</option>
+                <option>Burst pipe or major leak</option>
+                <option>Sewage backup or flooding</option>
+                <option>No hot water</option>
+                <option>Clogged drain</option>
+                <option>Something else</option>
+              </select>
+              <button type="submit" class="submit">Request a Call Back</button>
+            </form>
+            <p class="form-note">For the fastest help, call <a href="tel:+15093855593">(509) 385-5593</a>.</p>
+            <ul class="form-trust">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#ED1C24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Licensed and insured</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#ED1C24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>4.9 on Google</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#ED1C24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Warranty on all work</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="content">
+      <div class="footer-wr">
+        <div class="footer-left">
+          <img src="images/logo.svg" alt="Division One Plumbing" width="110" height="53">
+          <p>8007 E Trent Ave, Spokane Valley, WA 99212. Licensed, bonded and insured in Washington and Idaho.</p>
+        </div>
+        <p class="footer-right">Copyright 2026 Division One Plumbing. <a href="https://divisiononeplumbing.com/privacy-policy/">Privacy</a> and <a href="https://divisiononeplumbing.com/terms-and-conditions/">Terms</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (ev) {
+        var t = document.querySelector(a.getAttribute('href')); if (!t) return;
+        ev.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 16, behavior: 'smooth' });
+      });
+    });
+    var hero = document.querySelector('.hero'), heroTop = document.querySelector('.hero-top'), heroBg = document.querySelector('.hero-bg');
+    var fit = function () { if (hero && heroTop && heroBg) heroBg.style.height = Math.round(heroTop.getBoundingClientRect().bottom - hero.getBoundingClientRect().top) + 'px'; };
+    fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    var q = document.getElementById('reviews'), count = document.querySelector('.rev-count'), btns = document.querySelectorAll('.rev-btn');
+    if (q && count) {
+      var cards = q.children;
+      var state = function () {
+        var w = cards[0].getBoundingClientRect().width, gap = parseFloat(getComputedStyle(q).columnGap) || 12;
+        var per = Math.max(1, Math.round((q.clientWidth + gap) / (w + gap))), pages = Math.ceil(cards.length / per);
+        var idx = Math.min(pages - 1, Math.max(0, Math.round(q.scrollLeft / ((w + gap) * per))));
+        count.textContent = (idx + 1) + ' of ' + pages;
+        if (btns.length) { btns[0].disabled = idx === 0; btns[1].disabled = idx >= pages - 1; }
+      };
+      btns.forEach(function (b) { b.addEventListener('click', function () { q.scrollBy({ left: Number(b.getAttribute('data-dir')) * (q.clientWidth + 12), behavior: 'smooth' }); }); });
+      q.addEventListener('scroll', function () { window.requestAnimationFrame(state); }, { passive: true });
+      window.addEventListener('resize', state); state();
+    }
+    var form = document.querySelector('.lead-form');
+    if (form) form.addEventListener('submit', function (ev) { ev.preventDefault(); window.location.href = form.getAttribute('data-redirect') || 'thanks.html'; });
+    var params = new URLSearchParams(window.location.search);
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'].forEach(function (k) {
+      var f = document.querySelector('input[name="' + k + '"]'); if (f && params.get(k)) f.value = params.get(k);
+    });
+  })();
+  </script>
+</body>
+</html>
