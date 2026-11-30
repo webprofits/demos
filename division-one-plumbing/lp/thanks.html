@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Request Received | Division One Plumbing</title>
+  <meta name="description" content="Thanks, your request is in. A Division One Plumbing team member will call you back about your plumbing emergency.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Thank-you page: same header, type and cards as the landing page. */
+    :root { --navy: #003087; --red: #ED1C24; --ink: #001233; --body: #242424; --muted: #59585B; --soft: #F1F1F1; --line: #DADBDD; --gutter: 24px; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { color: var(--body); background: #fff; font-size: 16px; line-height: 1.5; min-height: 100vh; display: flex; flex-direction: column; }
+    img { max-width: 100%; height: auto; display: block; object-fit: initial; }
+    p { max-width: none; margin: 0; }
+    h1, h2 { font-family: var(--font-heading); margin: 0; }
+    .content { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); width: 100%; }
+
+    .header { background: #F1F1F1; padding: 6px 0; }
+    .header-wr { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .header-logo img { width: 120px; height: auto; }
+    .phone { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .phone svg { width: 28px; height: 28px; flex: none; }
+    .phone b { display: block; color: var(--navy); font-size: 19px; font-weight: 800; line-height: 1.15; white-space: nowrap; }
+    .phone small { display: block; color: var(--red); font-size: 13px; font-weight: 600; line-height: 1.2; }
+
+    .thanks { flex: 1; padding: 48px 0 56px; }
+    .thanks-wr { max-width: 640px; }
+    .thanks-wr h1 { text-wrap: balance; }
+    .tick { width: 44px; height: 44px; margin: 0 0 16px; }
+    .eyebrow { display: block; font-size: 12px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; color: var(--red); margin: 0 0 8px; }
+    h1 { font-size: 40px; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; color: var(--navy); margin: 0 0 16px; }
+    h1 span { color: var(--red); }
+    .lead { font-size: 18px; line-height: 1.5; text-wrap: pretty; }
+    .block { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 32px; }
+    .block h2 { font-size: 21px; font-weight: 800; letter-spacing: -.01em; line-height: 1.25; color: var(--navy); margin: 0 0 12px; }
+    .steps { display: grid; gap: 12px; list-style: none; margin: 0; padding: 0; }
+    .steps li { background: var(--soft); border-radius: 6px; padding: 14px 16px; display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; font-size: 15px; line-height: 1.45; }
+    .steps .num { width: 18px; height: 18px; margin-top: 2px; display: flex; align-items: center; justify-content: center; background: var(--red); color: #fff; border-radius: 4px; font-size: 13px; font-weight: 800; line-height: 1; }
+    .sooner { font-size: 16px; }
+    .call { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; margin-top: 20px; padding: 0 28px; font-size: 17px; font-weight: 700; line-height: 1; color: #fff; background: var(--red); border: 2px solid var(--red); border-radius: 5px; text-decoration: none; text-transform: uppercase; letter-spacing: .5px; box-shadow: 0 6px 14px rgba(237,28,36,.26); transition: background .3s ease, color .3s ease; }
+    .call:hover { background: #fff; color: var(--red); }
+    .call svg { width: 20px; height: 20px; flex: none; }
+    .back { display: inline-block; margin: 20px 0 0 20px; font-size: 15px; font-weight: 600; color: var(--navy); }
+
+    .footer { background: var(--soft); border-top: 1px solid var(--line); padding: 20px 0; font-size: 13px; color: #4a4a4a; }
+    .footer-wr { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .footer-left { display: flex; align-items: center; gap: 18px; }
+    .footer-left img { width: 110px; height: auto; flex: none; }
+    .footer-right { text-align: right; white-space: nowrap; }
+    .footer a { color: var(--navy); }
+
+    @media (max-width: 700px) {
+      :root { --gutter: 20px; }
+      body { font-size: 15px; }
+      .header { padding: 8px 0; }
+      .header-logo img { width: 104px; }
+      .phone svg { width: 20px; height: 20px; }
+      .phone b { font-size: 15px; font-weight: 700; }
+      .phone small { display: none; }
+      .thanks { padding: 24px 0 32px; }
+      .tick { width: 36px; height: 36px; margin-bottom: 12px; }
+      h1 { font-size: 29px; margin-bottom: 12px; }
+      .lead { font-size: 16px; line-height: 1.45; }
+      .block { margin-top: 26px; padding-top: 26px; }
+      .block h2 { font-size: 18px; }
+      .steps { gap: 8px; }
+      .steps li { padding: 12px 14px; font-size: 14.5px; }
+      .call { display: flex; width: 100%; min-height: 52px; font-size: 16px; }
+      .back { display: block; margin: 20px 0 0; text-align: center; }
+      .footer-wr { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .footer-left { align-items: flex-start; gap: 12px; }
+      .footer-left img { width: 100px; }
+      .footer-right { text-align: left; white-space: normal; }
+    }
+    @media (max-width: 480px) {
+      h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="content header-wr">
+      <a href="index.html" class="header-logo"><img src="images/logo.svg" alt="Division One Plumbing" width="120" height="58"></a>
+      <a class="phone" href="tel:+15093855593">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#003087" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/><path d="M14.5 6.2a3.6 3.6 0 0 1 3.3 3.3M14.5 2.8a7 7 0 0 1 6.7 6.7" fill="none" stroke="#ED1C24" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span><b>(509) 385-5593</b><small>Answered Live 24 Hours</small></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="thanks">
+    <div class="content">
+      <div class="thanks-wr">
+        <svg class="tick" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#ED1C24"/><path d="M12.5 22.8l6.4 6.4 12.8-13.4" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="eyebrow">Call back request received</span>
+        <h1><span>Thanks,</span> Your Request Is In</h1>
+        <p class="lead">A Division One team member will call you back about your plumbing emergency.</p>
+
+        <div class="block">
+          <span class="eyebrow">What happens next</span>
+          <h2>Your Call Back in 3 Steps</h2>
+          <ol class="steps">
+            <li><span class="num">1</span><span>We'll call you back to confirm the problem.</span></li>
+            <li><span class="num">2</span><span>A licensed plumber comes out with tools and parts for most jobs.</span></li>
+            <li><span class="num">3</span><span>You see the price up front, then we do the work.</span></li>
+          </ol>
+        </div>
+
+        <div class="block">
+          <p class="sooner">Can't wait? We answer the phone live, 24 hours a day.</p>
+          <a class="call" href="tel:+15093855593"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Call (509) 385-5593</a>
+          <a class="back" href="index.html">Back to the page</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="content footer-wr">
+      <div class="footer-left">
+        <img src="images/logo.svg" alt="Division One Plumbing" width="110" height="53">
+        <p>8007 E Trent Ave, Spokane Valley, WA 99212. Licensed, bonded and insured in Washington and Idaho.</p>
+      </div>
+      <p class="footer-right">Copyright 2026 Division One Plumbing. <a href="https://divisiononeplumbing.com/privacy-policy/">Privacy</a> and <a href="https://divisiononeplumbing.com/terms-and-conditions/">Terms</a></p>
+    </div>
+  </div>
+</body>
+</html>
